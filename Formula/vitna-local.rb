@@ -1,26 +1,26 @@
 class VitnaLocal < Formula
-  desc "Single-binary Apache-2.0 Rust web reader, crawler, diff, extract, local API, and stdio MCP server"
+  desc "Single-binary Apache-2.0 Rust web reader, crawler, diff, extract, and offline stdio MCP server"
   homepage "https://vitna.ai/local"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.0/vitna-local-aarch64-apple-darwin.tar.gz"
-      sha256 "dbd09d5ebf35ed3d052d18e680edecfb62d93659c937196d7c17744f7fca0f1a"
+      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.1/vitna-local-aarch64-apple-darwin.tar.gz"
+      sha256 "103caea321f85a35507693c650104998791af17aa82e0606e1c0e3d882cbab0e"
     else
-      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.0/vitna-local-x86_64-apple-darwin.tar.gz"
-      sha256 "5998c2395bf00924fcf126b1d9f886cd0b09eb344695d6ac241b76a089dc5df4"
+      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.1/vitna-local-x86_64-apple-darwin.tar.gz"
+      sha256 "5f11b810e42f938bed1c9683e9e819b1943e971f9c8d83459b0f7285e62fdd8f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.0/vitna-local-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "587a8477eab5dfe76d5d7c3868b004a3e3d1492bdc14edcb66751de281f0d7fd"
+      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.1/vitna-local-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b73e73f774eb4c18dee9516d6ff858eb708d86810ce82281d5285958f9bb9fe8"
     else
-      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.0/vitna-local-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c608d32f3fb262b2b4c9312c4d0e1be649de3d201cdada9a4b048e2bb915b07"
+      url "https://github.com/convexityos/vitna-local/releases/download/v0.2.1/vitna-local-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1e87bb4d0410395461d3e2f6ba33c2bc90d1de90b8e2ff84fae2df0b0b86b980"
     end
   end
 
@@ -29,6 +29,6 @@ class VitnaLocal < Formula
   end
 
   test do
-    assert_match "vitna-local 0.2.0", shell_output("#{bin}/vitna-local --version")
+    assert_match "vitna-local #{version}", shell_output("#{bin}/vitna-local --version")
   end
 end
