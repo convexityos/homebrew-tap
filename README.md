@@ -1,16 +1,25 @@
-# Convexity / Vitna Homebrew Tap
+# ConvexityOS / Vitna Homebrew Tap
 
-Install [Vitna Local](https://github.com/convexityos/vitna-local) (Apache-2.0 single-binary Rust web reader, concurrent crawler, structural diff, local API server, and native stdio MCP server):
+Official Homebrew formulae for ConvexityOS and Vitna open-source CLI tools.
+
+## Tap once
 
 ```bash
-brew install convexityos/tap/vitna-local
+brew tap convexityos/tap
 ```
 
-Quick start:
+## Available Formulae
+
+| Formula | Version | Description | Install |
+|---|---:|---|---|
+| [`vitna-local`](https://github.com/convexityos/vitna-local) | `0.3.0` | Single-binary Apache-2.0 Rust web reader, crawler, diff, extract, and offline stdio MCP server | `brew install convexityos/tap/vitna-local` |
+| [`vitna-anchor`](https://github.com/convexityos/vitna-anchor) | `0.3.0` | Pure C + CUDA MoE inference engine serving OpenAI & Anthropic APIs locally | `brew install convexityos/tap/vitna-anchor` |
+| [`vitna-code`](https://github.com/convexityos/vitna-code) | `0.1.0` | Local-first, tamper-evident Rust coding agent (`vitna`, `vitna-coded`, `vitna-tui`) | `brew install convexityos/tap/vitna-code` |
+
+## Quick start
 
 ```bash
 vitna-local --version
-vitna-local bench --pages 100 --concurrency 8
-vitna-local init --dry-run
-vitna-local serve
+vitna-anchor --help
+vitna --version
 ```
